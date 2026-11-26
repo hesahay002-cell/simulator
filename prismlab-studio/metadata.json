@@ -1,0 +1,6 @@
+{
+  "name": "PrismLab Studio",
+  "description": "Interactive IIT JEE Advanced Physics and Chemistry simulation generator with standalone glassmorphic HTML5 export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
